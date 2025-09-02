@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traco Website</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo-container">
+      <img src="Image/logo.png" alt="Traco Logo">
+      <span class="logo-text">TRACO</span>
+    </div>
+
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="index.html" class="active">Blogs</a>
+      <a href="partner.html">Become a Partner</a>
+    </div>
+
+    <a href="user.html" class="profile-icon">
+      <i class="fa-solid fa-circle-user"></i>
+    </a>
+  </nav>
+
+  <!-- BANNER -->
+  <section class="banner">
+    <div class="banner-text">
+      <h1>Don’t Just Gain info<br><span>Build Knowledge</span></h1>
+      <p>Whether you’re a new investor or a <br>market expert, we’ve got something for everyone at the <span>TRACO</span> blog</p>
+    </div>
+
+    <div class="banner-image">
+      <div class="outer-oval">
+        <img src="Image/partnerimg.jpg" alt="Person">
+      </div>
+      <div class="icon top">✦</div>
+      <div class="icon bottom">✦</div>
+    </div>
+  </section>
+
+  <!-- TABS -->
+  <div class="tabs">
+    <div class="tab" data-tab="stocks">Stocks</div>
+    <div class="tab active" data-tab="mutual">Mutual Funds</div>
+    <div class="tab" data-tab="personal">Personal Finance</div>
+    <div class="tab" data-tab="futures">Futures & Options</div>
+  </div>
+
+  <!-- CARDS: STOCKS -->
+  <div id="stocks" class="cards">
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="Image/stock1.jfif" alt="">
+        <h3>Stocks Trend</h3>
+      </div>
+      <div class="card-content">
+        <div class="meta">5 Mins Read · 10 May 2025</div>
+        <p>Beginner-friendly guide to understanding how stock investments work.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="Image/stock2.jpg" alt="">
+        <h3>Bluechip Analysis</h3>
+      </div>
+      <div class="card-content">
+        <div class="meta">4 Mins Read · 12 May 2025</div>
+        <p>Learn the key differences between growth stocks and value stocks.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="Image/stock3.jpg" alt="">
+        <h3>Benefits of Investing in Stocks</h3>
+      </div>
+      <div class="card-content">
+        <div class="meta">3 Mins Read · 15 May 2025</div>
+        <p>Explore pros and cons of direct stock investing.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARDS: MUTUAL FUNDS -->
+  <div id="mutual" class="cards active">
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="Image/mf1.jpg" alt="">
+        <h3>5 Years SIP Trend</h3>
+      </div>
+      <div class="card-content">
+        <div class="meta">5 Mins Read · 20 May 2025</div>
+        <p>A beginner-friendly guide to <br>understanding how mutual<br> funds work, what they matter,</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="Image/mf2.png" alt="">
+        <h3>Nifty Bees V/S Nifty Index</h3>
+      </div>
+      <div class="card-content">
+        <div class="meta">4 Mins Read · 05 Apr 2025</div>
+        <p>From equity to debt to hybrid <br> learn the key differences<br> between mutual fund types</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="Image/mf3.png" alt="">
+        <h3>Benefits of Investing TREPS</h3>
+      </div>
+      <div class="card-content">
+        <div class="meta">2 Mins Read · 20 Jun 2025</div>
+        <p>Explore pros and cons of <br>investing regularly via  SIP or <br>making one-time lump sum </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PERSONAL FINANCE -->
+  <div id="personal" class="cards">
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="Image/pf1.jpg" alt="">
+        <h3>Stocks Trend</h3>
+      </div>
+      <div class="card-content">
+        <div class="meta">5 Mins Read · 10 May 2025</div>
+        <p>Beginner-friendly guide to understanding how stock investments work.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="Image/pf2.jpg" alt="">
+        <h3>Bluechip Analysis</h3>
+      </div>
+      <div class="card-content">
+        <div class="meta">4 Mins Read · 12 May 2025</div>
+        <p>Learn the key differences between growth stocks and value stocks.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="Image/pf3.jpg" alt="">
+        <h3>Benefits of Investing in Stocks</h3>
+      </div>
+      <div class="card-content">
+        <div class="meta">3 Mins Read · 15 May 2025</div>
+        <p>Explore pros and cons of direct stock investing.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FUTURES & OPTIONS -->
+  <div id="futures" class="cards">
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="Image/stock1.jfif" alt="">
+        <h3>Stocks Trend</h3>
+      </div>
+      <div class="card-content">
+        <div class="meta">5 Mins Read · 10 May 2025</div>
+        <p>Beginner-friendly guide to understanding how stock investments work.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="Image/stock2.jpg" alt="">
+        <h3>Bluechip Analysis</h3>
+      </div>
+      <div class="card-content">
+        <div class="meta">4 Mins Read · 12 May 2025</div>
+        <p>Learn the key differences between growth stocks and value stocks.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-wrapper">
+        <img src="Image/stock3.jpg" alt="">
+        <h3>Benefits of Investing in Stocks</h3>
+      </div>
+      <div class="card-content">
+        <div class="meta">3 Mins Read · 15 May 2025</div>
+        <p>Explore pros and cons of direct stock investing.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MORE BUTTON -->
+  <div class="center-wrapper">
+    <button class="btn">
+      More <i class="fa-solid fa-arrow-down"></i>
+    </button>
+  </div>
+
+  <!-- FOOTER -->
+<footer>
+  <div class="footer-logo">
+    <div class="logo-wrapper">
+      <img src="Image/logo.png" alt="TRACO Logo">
+      <h2>TRACO</h2>
+    </div>
+    <p>Get in Touch</p>
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-x-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <div class="footer-col">
+    <h3>Home</h3>
+    <ul>
+      <li><a href="#">Trade Investor</a></li>
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Blogs</a></li>
+      <li><a href="#">Become a Partner</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-col">
+    <h3>Information</h3>
+    <ul>
+      <li><a href="#">Market Explore</a></li>
+      <li><a href="#">Ready Token</a></li>
+      <li><a href="#">Main Option</a></li>
+      <li><a href="#">File Checking</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-col">
+    <h3>Resources</h3>
+    <ul>
+      <li><a href="#">FAQ’s</a></li>
+      <li><a href="#">Blogs</a></li>
+      <li><a href="#">Doc</a></li>
+      <li><a href="#">Press Kit</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-col newsletter">
+    <h3>Newsletter</h3>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Enter Your Email">
+      <button type="submit">Subscribe</button>
+    </form>
+    <p>NFT’s are Transforming the way Commerce is a Transacted.</p>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
